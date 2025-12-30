@@ -1,0 +1,10 @@
+reviews:
+  profile: assertive
+  tools:
+    golangci-lint:
+      enabled: true
+    ruff:
+      enabled: true
+      config_file: "pyproject.toml"
+    gitleaks:
+      enabled: true
